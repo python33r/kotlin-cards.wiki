@@ -1,2 +1,2 @@
 * Thoughts on design
-* Ideas for further development
+* [[Ideas]] for further development
