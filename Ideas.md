@@ -5,19 +5,4 @@
 
 * Move vararg and string-based constructors up from `BlackjackHand`/`PokerHand` into `CardCollection`?
 
-* Move generation of string representations up into `CardCollection`?
-
-* Support use of chars/strings other than space to separate cards in string representations of a collection?
-
-  * By overloading `toString()` and adding a parameter to `plainString()`
-
-    ```kotlin
-    fun toString(sep: String) { ... }
-    fun plainString(sep: String = " ") { ... }
-    ```
-
-* Allow optional prefix and suffix when generating string reps? Together with support for alternate seperators, this would allow generation of representations like `[AC,JH]` or `<TS:3C:9D:4S:9H>`.
-
-* Replace infix `contains` in `CardCollection` with operator equivalent? Or support both variants?
-
 * Allow `sort()` in `CardCollection` to take a lambda argument specifying a different method of card comparison?
