@@ -4,5 +4,3 @@
   ```
 
 * Move vararg and string-based constructors up from `BlackjackHand`/`PokerHand` into `CardCollection`?
-
-* Allow `sort()` in `CardCollection` to take a lambda argument specifying a different method of card comparison?
