@@ -16,6 +16,8 @@
     fun plainString(sep: String = " ") { ... }
     ```
 
+* Allow optional prefix and suffix when generating string reps? Together with support for alternate seperators, this would allow generation of representations like `[AC,JH]` or `<TS:3C:9D:4S:9H>`.
+
 * Replace infix `contains` in `CardCollection` with operator equivalent? Or support both variants?
 
 * Allow `sort()` in `CardCollection` to take a lambda argument specifying a different method of card comparison?
